@@ -1,8 +1,8 @@
 class Dashcam < Formula
   desc "Records what AI coding agents do on your Mac"
   homepage "https://github.com/iSerganov/dashcam"
-  url "https://github.com/iSerganov/dashcam/releases/download/v0.1.0/dashcam-0.1.0.tar.gz"
-  sha256 "adb0ca954d0875fab0e57d6951c93cc6cddbee4ea064e339f9df4cb1ddd2c5ff"
+  url "https://github.com/iSerganov/dashcam/releases/download/v0.1.1/dashcam-0.1.1.tar.gz"
+  sha256 "12a7b1b67a479aed2b980ba13d23579583adf9fc1a8719f5417c0b793c4c10c1"
   license "Apache-2.0"
 
   depends_on "go" => :build
